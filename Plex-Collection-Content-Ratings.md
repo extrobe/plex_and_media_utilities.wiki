@@ -1,7 +1,7 @@
 # Plex Collection Content Ratings 
 Script to mass-update Content Ratings of collections based on their contents
 
-[Direct Link](https://github.com/extrobe/plex_and_media_utilities/blob/main/plex_collection_content_rating.py)
+[Direct Link to Source](https://github.com/extrobe/plex_and_media_utilities/blob/main/plex_collection_content_rating.py)
 
 ## Overview
 Scans your Plex collections, and updates the Colection content rating to match the 'lowest' rating of the films within the collection
