@@ -33,13 +33,13 @@ This script DOES NOT change anything in Sonarr. Only YOU do that. However, you s
 
 
 ## Setup
-You only need the main.py file.
+You only need the sonarr_episode_changes.py file.
 
 Open a terminal in the same folder as the file
 
 use the command
 
-`[python|python3] main.py `
+`[python|python3] sonarr_episode_changes.py `
 
 with the following arguments;
 
