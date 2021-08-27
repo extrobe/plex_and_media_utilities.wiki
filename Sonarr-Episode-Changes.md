@@ -1,6 +1,8 @@
 # sonarr_episode_changes
 Simple tool to find mismatches between files and episodes
 
+[Direct Link](https://github.com/extrobe/plex_and_media_utilities/blob/main/sonarr_episode_changes.py)
+
 ## Overview
 This script is design to help identofy when there have been changes to the season/episode ordering at TVDB (the episode meta source for Sonarr)
 

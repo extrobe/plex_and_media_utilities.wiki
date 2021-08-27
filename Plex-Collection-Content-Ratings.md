@@ -1,6 +1,8 @@
 # Plex Collection Content Ratings 
 Script to mass-update Content Ratings of collections based on their contents
 
+[Direct Link](https://github.com/extrobe/plex_and_media_utilities/blob/main/plex_collection_content_rating.py)
+
 ## Overview
 Scans your Plex collections, and updates the Colection content rating to match the 'lowest' rating of the films within the collection
 
@@ -10,7 +12,7 @@ This will ensure that collections containing a mixture of content ratings will s
 Note: This Doesn't mean the restricted user will see the restricted items - they will see the Collection, along with any items that meet the profile limit.
 
 ### Example of Unaligned Collection
-![Alt text](screens/content_rating.png?raw=true "Title")
+![Alt text](screens/collection_rating.png?raw=true "Title")
 
 Here, my Harry Potter has a Content Rating of gb/12 (Unsuitable for those under 12). Although some of the films are indeed a 12, some of the are PG.
 
@@ -81,7 +83,7 @@ To set no LIMIT, set the value to `None`, and all collections will be scanned
 Example 1: `LIMIT = None`
 Example 2: `LIMIT = 20`
 
-## Setup
+## Script Execution
 You only need the sonarr_episode_changes.py file.
 
 Open a terminal in the same folder as the file
