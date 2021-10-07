@@ -52,12 +52,19 @@ You will need to update the Python script with the following;
 
 `client_secret` = the Secret from your reddit application
 
-### Option Setting - Excluded Users
+### Optional Setting - Excluded Users
 If you want to filter out select users, you can add them to a comma separated list of users, eg
 
 `exclude_auth = ["user","user2"]`
 
 This is useful when you have a preferred style of Title Card, and want to exclude those that dont fit it
+
+### Optional Setting - Full Pack Only
+Some submissions are for full seasons / full shows, and others are for single episodes. Use this option to remove single episode submissions
+
+`FULL_PACK_ONLY = True|False`
+
+Where `True` filters out single episodes
 
 ## Script Execution
 You only need the plex_title_card_finder.py file.
