@@ -52,6 +52,12 @@ You will need to update the Python script with the following;
 
 `client_secret` = the Secret from your reddit application
 
+### Option Setting - Excluded Users
+If you want to filter out select users, you can add them to a comma separated list of users, eg
+`exclude_auth = ["user","user2"]`
+
+This is useful when you have a preferred style of Title Card, and want to exclude those that dont fit it
+
 ## Script Execution
 You only need the plex_title_card_finder.py file.
 
