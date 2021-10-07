@@ -43,10 +43,13 @@ This provides a python wrapper over the Reddit API
 You will need to update the Python script with the following;
 
 `sonarr_apikey` = your Sonarr API Key
+
 `sonarr_url` = your Sonarr URL
+
 `sonarr_port` = your Sonarr Port (default = 8989)
 
 `client_id` = the ClientID from your reddit application
+
 `client_secret` = the Secret from your reddit application
 
 ## Script Execution
