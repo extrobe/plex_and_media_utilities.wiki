@@ -1,0 +1,64 @@
+# Plex Title Card Finder
+Looks up any shows you have against the subreddit r/PlexTitleCards to find any matches
+
+[Direct Link to Source](https://github.com/extrobe/plex_and_media_utilities/blob/main/plex_title_card_finder.py)
+
+## Overview
+Many users are starting to add individual Title Cards for TV Show Episdoes.
+One of the best sources of these files is the subreddit r/PlexTitleCards
+
+This script will first connect to your Sonarr instances, and for each show in your library will initiate a scan against the subreddit for any submissions matching that name
+
+## Usage
+Edit and run the script.
+
+It will generate an output file listing all the shows where it found a match to a submission on Reddit. It will list the name of the post, the user who posted it, and a URL to that post
+
+## Setup
+
+### Create Reddit Application
+In order to use this script, you will first need to register an application with Reddit. 
+
+* Browse to https://www.reddit.com/prefs/apps
+* At the bottom, select 'Create another app'
+* Give it any name
+* Select `Script` as the type
+* enter `http://127.0.0.1:65010/authorize_callback` as the redirect url
+* Select `Create app`
+* Make a note of your user Client ID & Client Secret that get generated
+
+
+![Alt text](screens/reddit_app_create.png?raw=true "Title")
+
+
+In this example, my ClientID = `TedNtE_IPeymH2g1ur8jhg` and Secret = `QGic1MO94WToqH0qBz4WhDM0Ttdqww`
+
+### Install Praw
+In your python terminal, install PRAW
+`pip install praw`
+
+This provides a python wrapper over the Reddit API
+
+### Update the python script
+You will need to update the Python script with the following;
+
+`sonarr_apikey` = your Sonarr API Key
+`sonarr_url` = your Sonarr URL
+`sonarr_port` = your Sonarr Port (default = 8989)
+
+`client_id` = the ClientID from your reddit application
+`client_secret` = the Secret from your reddit application
+
+## Script Execution
+You only need the plex_title_card_finder.py file.
+
+Open a terminal in the same folder as the file
+
+use the command
+
+`[python|python3] plex_title_card_finder.py`
+
+_(Requires Python3. I have Python mapped to Python3)_
+
+this will create an output file for you to review
+

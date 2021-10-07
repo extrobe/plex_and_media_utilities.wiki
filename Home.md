@@ -6,6 +6,7 @@ Please read each one carefully!
 
 * [Sonarr Episode Changes](https://github.com/extrobe/plex_and_media_utilities/wiki/Sonarr-Episode-Changes)
 * [Plex Collection Content Ratings](https://github.com/extrobe/plex_and_media_utilities/wiki/Plex-Collection-Content-Ratings)
+* [Plex Title Card Finder](https://github.com/extrobe/plex_and_media_utilities/wiki/Plex-Title-Card-Finder)
 * [Plex Meta Manager YML File Creation]()
 
 ## Common Tasks
