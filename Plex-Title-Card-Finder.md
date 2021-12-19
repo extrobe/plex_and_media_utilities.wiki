@@ -1,5 +1,5 @@
 # Plex Title Card Finder
-Looks up any shows you have against the subreddit r/PlexTitleCards to find any matches
+Looks up any shows you have against the subreddit r/PlexTitleCards to find any matches, and flag any 'incomplete' asset sets in your library.
 
 [Direct Link to Source](https://github.com/extrobe/plex_and_media_utilities/blob/main/plex_title_card_finder.py)
 
@@ -8,6 +8,8 @@ Many users are starting to add individual Title Cards for TV Show Episdoes.
 One of the best sources of these files is the subreddit r/PlexTitleCards
 
 This script will first connect to your Sonarr instances, and for each show in your library will initiate a scan against the subreddit for any submissions matching that name
+
+The latest version will also allow you to scan your assets directory against your episode listing and flag any shows where you have some Title Card assets, but are missing some (eg newly released episodes)
 
 ## Usage
 Edit and run the script.
@@ -65,6 +67,20 @@ Some submissions are for full seasons / full shows, and others are for single ep
 `FULL_PACK_ONLY = True|False`
 
 Where `True` filters out single episodes
+
+### Scan for missing assets
+If you have any title cards in your assets folder, the script will not attempt to search Reddit for them.
+
+However, it's possible you don't have all files present. If you enable Scan for Missing Assets, the script will compare your assets folder with the episode files you have, and flag any missing files.
+
+You can control this behaviour via the following script settings...
+
+`SCAN_FOR_MISSING` set to `True` to enable the Scan for Missing service
+
+`INCLUDE_SPECIALS` set to `True` to include Special seasons in the scan, or `False` to exclude them
+
+`PRINT_SOURCE` If you keep a `source.txt` file along side your assets, setting this flag to `True` will extract your source URL's and list the alongside any missing files. This helps speed up locating any missing items.
+
 
 ## Script Execution
 You only need the plex_title_card_finder.py file.
